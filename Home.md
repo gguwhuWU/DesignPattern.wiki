@@ -8,4 +8,4 @@ Welcome to the DesignPattern wiki!
 
 4.代理(Proxy)
 
-5.
+5.工廠方法(Factory)
