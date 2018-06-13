@@ -16,4 +16,10 @@ Welcome to the DesignPattern wiki!
 
 8.外觀(Facade)
 
-9.Builder(建造者)
+9.建造者(Builder)
+
+10.觀察者(Observer)
+
+11.抽象工廠(AbstractFactory)
+
+12.狀態(State)
