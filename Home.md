@@ -23,3 +23,6 @@ Welcome to the DesignPattern wiki!
 11.抽象工廠(AbstractFactory)
 
 12.狀態(State)
+
+Attached:
+1.Reflection
