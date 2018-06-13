@@ -25,4 +25,5 @@ Welcome to the DesignPattern wiki!
 12.狀態(State)
 
 Attached:
+
 1.Reflection
