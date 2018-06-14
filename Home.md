@@ -30,6 +30,8 @@ Welcome to the DesignPattern wiki!
 
 14.組合(Composite)
 
+15.迭代器(Iterator)(c#已實作)
+
 Attached:
 
 1. Reflection
