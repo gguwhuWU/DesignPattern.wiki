@@ -32,6 +32,12 @@ Welcome to the DesignPattern wiki!
 
 15.迭代器(Iterator)(c#已實作)
 
+16.獨體(Singleton)
+
+17.橋接(Bridge)
+
+18.命令(Command)
+
 Attached:
 
 1. Reflection
