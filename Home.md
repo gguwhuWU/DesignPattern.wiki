@@ -38,6 +38,10 @@ Welcome to the DesignPattern wiki!
 
 18.命令(Command)
 
+19.責任鏈(Chain Of Responsibility)
+
+20.仲介者(Mediator)
+
 Attached:
 
 1. Reflection
