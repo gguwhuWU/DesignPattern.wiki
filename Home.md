@@ -51,3 +51,5 @@ Welcome to the DesignPattern wiki!
 Attached:
 
 1. Reflection
+
+2. OOP
