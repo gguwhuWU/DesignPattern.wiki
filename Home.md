@@ -42,6 +42,12 @@ Welcome to the DesignPattern wiki!
 
 20.仲介者(Mediator)
 
+21.享元(Flyweight)
+
+22.解譯器(Interpreter)
+
+23.訪問者(Visitor)
+
 Attached:
 
 1. Reflection
