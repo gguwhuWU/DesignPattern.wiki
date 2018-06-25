@@ -50,6 +50,6 @@ Welcome to the DesignPattern wiki!
 
 Attached:
 
-1. Reflection
+1. 反射(Reflection)
 
-2. OOP
+2. 物件導向(Object-oriented programming)(OOP)
