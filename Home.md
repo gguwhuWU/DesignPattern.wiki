@@ -52,4 +52,4 @@ Attached:
 
 1. 反射(Reflection)
 
-2. 物件導向(Object-oriented programming)(OOP)
+2. 物件導向(Object-oriented programming / OOP)
